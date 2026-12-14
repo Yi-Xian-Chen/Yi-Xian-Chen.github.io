@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Midplane evolution gallery for the matched Q=0.75, 40–400 rg simulation quartet." />
+    <title>Q = 0.75 Disk Quartet</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <header class="hero">
+        <div>
+          <p class="eyebrow">MODEL 5 · MATCHED QUARTET</p>
+          <h1><i>Q</i> = 0.75 disk evolution</h1>
+          <p class="lede">A controlled 40–400 <i>r</i><sub>g</sub> comparison across two perturbation seeds and hydro versus double-loop MHD.</p>
+        </div>
+        <div class="summary" aria-label="Survey summary">
+          <span><strong>4</strong> cases</span>
+          <span><strong>3</strong> cartoons ready</span>
+          <span><strong>96×60×128</strong> mesh</span>
+        </div>
+      </header>
+
+      <section class="controls" aria-label="Gallery controls">
+        <p><span class="ready-dot"></span> Each card contains midplane, meridional, and 1D-profile movies.</p>
+      </section>
+
+      <section class="matrix" id="case-grid" aria-label="Simulation cases"></section>
+
+      <footer>
+        <p>Common setup: domain 40–400 <i>r</i><sub>g</sub> · disk 50–200 <i>r</i><sub>g</sub> · A20 perturbations · modes 8–16</p>
+        <p><i>Q</i><sub>ref</sub> = 0.75 · MHD cases use β₀ = 1000</p>
+      </footer>
+    </main>
+
+    <dialog id="movie-dialog">
+      <div class="dialog-head">
+        <div>
+          <p class="eyebrow" id="dialog-kicker"></p>
+          <h2 id="dialog-title"></h2>
+        </div>
+        <button class="close" id="close-dialog" aria-label="Close movie">Close</button>
+      </div>
+      <video id="movie-player" controls playsinline preload="metadata"></video>
+      <div class="movie-options" id="movie-options" aria-label="Movie views"></div>
+      <p class="movie-meta" id="dialog-meta"></p>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
