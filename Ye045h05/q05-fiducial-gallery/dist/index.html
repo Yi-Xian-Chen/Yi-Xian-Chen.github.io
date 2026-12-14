@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Midplane evolution gallery for the eight fiducial Q=0.5 collapsar-disk simulations." />
+    <title>Q = 0.5 Fiducial Disk Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <header class="hero">
+        <div>
+          <p class="eyebrow">MODEL 5 · FIDUCIAL SURVEY</p>
+          <h1><i>Q</i> = 0.5 disk evolution</h1>
+          <p class="lede">Eight controlled simulations spanning two domains, two perturbation seeds, and hydro versus double-loop MHD.</p>
+        </div>
+        <div class="summary" aria-label="Survey summary">
+          <span><strong>8</strong> cases</span>
+          <span><strong>7</strong> cartoons ready</span>
+          <span><strong>96×60×128</strong> mesh</span>
+        </div>
+      </header>
+
+      <section class="controls" aria-label="Gallery filters">
+        <div class="segmented" id="domain-filter">
+          <button class="active" data-domain="all">All domains</button>
+          <button data-domain="40–400">40–400 <i>r</i><sub>g</sub></button>
+          <button data-domain="30–400">30–400 <i>r</i><sub>g</sub></button>
+        </div>
+        <p><span class="ready-dot"></span> Click a ready case to play its midplane cartoon</p>
+      </section>
+
+      <section class="matrix" id="case-grid" aria-label="Simulation cases"></section>
+
+      <footer>
+        <p>Common setup: disk 50–200 <i>r</i><sub>g</sub> · A30 perturbations · modes 8–16 · <i>Q</i><sub>ref</sub> = 0.5</p>
+        <p>Cartoons use fixed color scales within each run.</p>
+      </footer>
+    </main>
+
+    <dialog id="movie-dialog">
+      <div class="dialog-head">
+        <div>
+          <p class="eyebrow" id="dialog-kicker"></p>
+          <h2 id="dialog-title"></h2>
+        </div>
+        <button class="close" id="close-dialog" aria-label="Close movie">Close</button>
+      </div>
+      <video id="movie-player" controls playsinline preload="metadata"></video>
+      <div class="movie-options" id="movie-options"></div>
+      <p class="movie-meta" id="dialog-meta"></p>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
