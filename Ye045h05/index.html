@@ -19,10 +19,11 @@
       .format { padding: 1.25rem; border: 1px solid #315d56; border-radius: 14px; background: #0a1b18; }
       .format p { color: #a9c0bb; font-size: .92rem; }
       .galleries { margin-top: 1.4rem; }
-      .gallery { display: block; margin: 1rem 0; padding: 1.1rem 1.3rem; border: 1px solid #47756d; border-radius: 14px; color: #d7f3ec; text-decoration: none; transition: background .15s, transform .15s; }
+      .gallery { display: grid; grid-template-columns: minmax(280px, .85fr) minmax(360px, 1.15fr); align-items: center; gap: 1.5rem; margin: 1rem 0; padding: 1.1rem 1.3rem; border: 1px solid #47756d; border-radius: 14px; color: #d7f3ec; text-decoration: none; transition: background .15s, transform .15s; }
       .gallery:hover { background: #173832; transform: translateY(-1px); }
       .gallery small { color: #9eb9b3; }
-      @media (max-width: 720px) { main { padding: 2.5rem 0; } .formats { grid-template-columns: 1fr; } }
+      .comparison { color: #9eb9b3; font-size: .92rem; }
+      @media (max-width: 720px) { main { padding: 2.5rem 0; } .formats { grid-template-columns: 1fr; } .gallery { grid-template-columns: 1fr; gap: .35rem; } }
     </style>
   </head>
   <body>
@@ -50,9 +51,9 @@
 
       <section class="galleries" aria-labelledby="galleries-title">
         <h2 id="galleries-title">Simulation galleries</h2>
-        <a class="gallery" href="q05-fiducial-gallery/dist/index.html"><i>Q</i> = 0.5 fiducial cases <small>· 8 cases</small></a>
-        <a class="gallery" href="q075-quartet-gallery/dist/index.html"><i>Q</i> = 0.75 matched quartet <small>· 4 cases</small></a>
-        <a class="gallery" href="q1-gallery/dist/index.html"><i>Q</i> = 1 matched pair <small>· 2 cases</small></a>
+        <a class="gallery" href="q05-fiducial-gallery/dist/index.html"><span><i>Q</i> = 0.5 fiducial cases <small>· 8 cases</small></span><span class="comparison">Hydro versus MHD · varying simulation domain and initial perturbation random seed</span></a>
+        <a class="gallery" href="q075-quartet-gallery/dist/index.html"><span><i>Q</i> = 0.75 matched quartet <small>· 4 cases</small></span><span class="comparison">Hydro versus MHD · varying initial perturbation random seed</span></a>
+        <a class="gallery" href="q1-gallery/dist/index.html"><span><i>Q</i> = 1 matched pair <small>· 2 cases</small></span><span class="comparison">Hydro versus MHD</span></a>
       </section>
     </main>
   </body>
