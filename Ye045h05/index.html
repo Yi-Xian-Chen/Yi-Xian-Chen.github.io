@@ -1,1 +1,59 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ye = 0.45, h = 0.5 disk evolution</title><style>body{font:18px system-ui;max-width:900px;margin:4rem auto;padding:0 2rem;background:#071412;color:#e8f1ef}a{display:block;margin:1rem 0;padding:1rem 1.2rem;border:1px solid #47756d;border-radius:12px;color:#d7f3ec;text-decoration:none}a:hover{background:#173832}small{color:#9eb9b3}</style></head><body><h1>Ye = 0.45, h = 0.5 disk evolution</h1><p><small>Local, self-contained galleries; each case offers midplane, meridional, and 1D-profile movies.</small></p><a href="q05-fiducial-gallery/dist/index.html">Q = 0.5 fiducial cases <small>· 8 cases</small></a><a href="q075-quartet-gallery/dist/index.html">Q = 0.75 matched quartet <small>· 4 cases</small></a><a href="q1-gallery/dist/index.html">Q = 1 matched pair <small>· 2 cases</small></a></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Disk-evolution movie galleries for Ye = 0.45 and h = 0.5." />
+    <title>Ye = 0.45, h = 0.5 disk evolution</title>
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #071412; color: #e8f1ef; font: 18px/1.55 system-ui, sans-serif; }
+      main { width: min(960px, calc(100% - 3rem)); margin: 0 auto; padding: 4rem 0; }
+      h1 { margin: 0; font-size: clamp(2.5rem, 7vw, 4.1rem); line-height: 1.08; letter-spacing: -.04em; }
+      h2 { margin: 3.5rem 0 .5rem; font-size: 1.6rem; }
+      h3 { margin: 0 0 .45rem; color: #d7f3ec; font-size: 1.08rem; }
+      p { margin: .65rem 0 0; }
+      .lede { max-width: 760px; color: #a9c0bb; font-size: 1.08rem; }
+      .formats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.4rem; }
+      .format { padding: 1.25rem; border: 1px solid #315d56; border-radius: 14px; background: #0a1b18; }
+      .format p { color: #a9c0bb; font-size: .92rem; }
+      .galleries { margin-top: 1.4rem; }
+      .gallery { display: block; margin: 1rem 0; padding: 1.1rem 1.3rem; border: 1px solid #47756d; border-radius: 14px; color: #d7f3ec; text-decoration: none; transition: background .15s, transform .15s; }
+      .gallery:hover { background: #173832; transform: translateY(-1px); }
+      .gallery small { color: #9eb9b3; }
+      @media (max-width: 720px) { main { padding: 2.5rem 0; } .formats { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1><i>Y</i><sub>e</sub> = 0.45, <i>h</i> = 0.5 disk evolution</h1>
+      <p class="lede">Explore the evolution of each simulation through three complementary movie formats, then choose a gallery organized by the initial Toomre <i>Q</i>.</p>
+
+      <section aria-labelledby="formats-title">
+        <h2 id="formats-title">Display formats</h2>
+        <div class="formats">
+          <article class="format">
+            <h3>Midplane</h3>
+            <p>A top-down view through the disk's equatorial plane, highlighting its radial and azimuthal structure as it evolves.</p>
+          </article>
+          <article class="format">
+            <h3>Meridional</h3>
+            <p>A vertical cross-section through the disk, showing its structure above and below the midplane.</p>
+          </article>
+          <article class="format">
+            <h3>1D profiles</h3>
+            <p>Radial diagnostic curves that summarize how key disk quantities change with radius and time.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="galleries" aria-labelledby="galleries-title">
+        <h2 id="galleries-title">Simulation galleries</h2>
+        <a class="gallery" href="q05-fiducial-gallery/dist/index.html"><i>Q</i> = 0.5 fiducial cases <small>· 8 cases</small></a>
+        <a class="gallery" href="q075-quartet-gallery/dist/index.html"><i>Q</i> = 0.75 matched quartet <small>· 4 cases</small></a>
+        <a class="gallery" href="q1-gallery/dist/index.html"><i>Q</i> = 1 matched pair <small>· 2 cases</small></a>
+      </section>
+    </main>
+  </body>
+</html>
