@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Matched Q=0.2 Hydro and MHD disk-evolution gallery for Ye=0.1 and h=0.15." />
+    <title>Q = 0.2 matched disk pair</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <header class="hero">
+        <div>
+          <p class="eyebrow">MATCHED PAIR · Q = 0.2</p>
+          <h1><i>Q</i> = 0.2 disk evolution</h1>
+          <p class="lede">Matched 40–400 <i>r</i><sub>g</sub> Hydro and MHD cases for <i>Y</i><sub>e</sub> = 0.1 and <i>h</i> = 0.15.</p>
+        </div>
+        <div class="summary" aria-label="Gallery summary">
+          <span><strong>2</strong> cases</span>
+          <span><strong>3</strong> views each</span>
+          <span><strong>96×60×128</strong> mesh</span>
+        </div>
+      </header>
+      <section class="controls"><p><span class="ready-dot"></span> Movie buttons are ordered Midplane → Meridional → 1D profiles.</p></section>
+      <section class="matrix" id="case-grid" aria-label="Simulation cases"></section>
+      <footer>
+        <p>Common setup: domain 40–400 <i>r</i><sub>g</sub> · disk 50–200 <i>r</i><sub>g</sub> · A30 perturbations · seed 12345</p>
+        <p>Density scale capped at 10¹¹ g cm⁻³ · MHD β₀ = 1000</p>
+      </footer>
+    </main>
+    <dialog id="movie-dialog">
+      <div class="dialog-head"><div><p class="eyebrow" id="dialog-kicker"></p><h2 id="dialog-title"></h2></div><button class="close" id="close-dialog" aria-label="Close movie">Close</button></div>
+      <video id="movie-player" controls playsinline preload="metadata"></video>
+      <div class="movie-options" id="movie-options" aria-label="Movie views"></div>
+      <p class="movie-meta" id="dialog-meta"></p>
+    </dialog>
+    <script src="app.js"></script>
+  </body>
+</html>

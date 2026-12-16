@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Disk-evolution movie galleries for Ye = 0.1 and h = 0.15." />
+    <title>Ye = 0.1, h = 0.15 disk evolution</title>
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #071412; color: #e8f1ef; font: 18px/1.55 system-ui, sans-serif; }
+      main { width: min(960px, calc(100% - 3rem)); margin: 0 auto; padding: 4rem 0; }
+      h1 { margin: 0; font-size: clamp(2.5rem, 7vw, 4.1rem); line-height: 1.08; letter-spacing: -.04em; }
+      h2 { margin: 3.5rem 0 .5rem; font-size: 1.6rem; }
+      h3 { margin: 0 0 .45rem; color: #d7f3ec; font-size: 1.08rem; }
+      p { margin: .65rem 0 0; }
+      .lede { max-width: 760px; color: #a9c0bb; font-size: 1.08rem; }
+      .formats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.4rem; }
+      .format { padding: 1.25rem; border: 1px solid #315d56; border-radius: 14px; background: #0a1b18; }
+      .format p { color: #a9c0bb; font-size: .92rem; }
+      .galleries { margin-top: 1.4rem; }
+      .gallery { display: grid; grid-template-columns: minmax(280px, .85fr) minmax(360px, 1.15fr); align-items: center; gap: 1.5rem; margin: 1rem 0; padding: 1.1rem 1.3rem; border: 1px solid #47756d; border-radius: 14px; color: #d7f3ec; text-decoration: none; transition: background .15s, transform .15s; }
+      .gallery:hover { background: #173832; transform: translateY(-1px); }
+      .gallery small, .comparison { color: #9eb9b3; }
+      .comparison { font-size: .92rem; }
+      @media (max-width: 720px) { main { padding: 2.5rem 0; } .formats { grid-template-columns: 1fr; } .gallery { grid-template-columns: 1fr; gap: .35rem; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1><i>Y</i><sub>e</sub> = 0.1, <i>h</i> = 0.15 disk evolution</h1>
+      <p class="lede">Explore the evolution of each simulation through three complementary movie formats, then choose a gallery organized by the initial Toomre <i>Q</i>.</p>
+
+      <section aria-labelledby="formats-title">
+        <h2 id="formats-title">Display formats</h2>
+        <div class="formats">
+          <article class="format"><h3>Midplane</h3><p>A top-down view through the disk's equatorial plane, highlighting its radial and azimuthal structure as it evolves.</p></article>
+          <article class="format"><h3>Meridional</h3><p>A vertical cross-section through the disk, showing its structure above and below the midplane.</p></article>
+          <article class="format"><h3>1D profiles</h3><p>Radial diagnostic curves that summarize how key disk quantities change with radius and time.</p></article>
+        </div>
+      </section>
+
+      <section class="galleries" aria-labelledby="galleries-title">
+        <h2 id="galleries-title">Simulation galleries</h2>
+        <a class="gallery" href="q02-gallery/dist/index.html"><span><i>Q</i> = 0.2 matched pair <small>· 2 cases</small></span><span class="comparison">Hydro versus MHD</span></a>
+      </section>
+    </main>
+  </body>
+</html>
