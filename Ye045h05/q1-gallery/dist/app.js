@@ -1,5 +1,5 @@
 const cases=[
- {kind:"Hydro",latest:"00026",end:26,movie:"assets/movies/q1_hydro_midplane.mp4",meridionalMovie:"assets/movies/q1_hydro_meridional.mp4",profileMovie:"assets/movies/q1_hydro_profiles.mp4"},
+ {kind:"Hydro",latest:"00038",end:38,movie:"assets/movies/q1_hydro_midplane.mp4",meridionalMovie:"assets/movies/q1_hydro_meridional.mp4",profileMovie:"assets/movies/q1_hydro_profiles.mp4"},
  {kind:"MHD",latest:"00053",end:53,movie:"assets/movies/q1_mhd_midplane.mp4",meridionalMovie:"assets/movies/q1_mhd_meridional.mp4",profileMovie:"assets/movies/q1_mhd_profiles.mp4"}
 ];
 const grid=document.querySelector("#case-grid"),dialog=document.querySelector("#movie-dialog"),player=document.querySelector("#movie-player"),options=document.querySelector("#movie-options");
