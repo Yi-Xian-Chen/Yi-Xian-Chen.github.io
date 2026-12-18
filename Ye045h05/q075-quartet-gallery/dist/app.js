@@ -1,7 +1,7 @@
 const cases = [
-  { seed:"12345", kind:"Hydro", latest:"00042", end:42, movie:"assets/movies/q075_seed12345_hydro_midplane_t0_t42.mp4", meridionalMovie:"assets/movies/q075_seed12345_hydro_meridional_t0_t42.mp4", profileMovie:"assets/movies/q075_seed12345_hydro_profiles.mp4" },
+  { seed:"12345", kind:"Hydro", latest:"00053", end:53, movie:"assets/movies/q075_seed12345_hydro_midplane_t0_t53.mp4", meridionalMovie:"assets/movies/q075_seed12345_hydro_meridional_t0_t53.mp4", profileMovie:"assets/movies/q075_seed12345_hydro_profiles_t0_t53.mp4" },
   { seed:"12345", kind:"MHD", latest:"00034", end:34, movie:"assets/movies/q075_seed12345_mhd_midplane_t0_t34.mp4", meridionalMovie:"assets/movies/q075_seed12345_mhd_meridional_t0_t34.mp4", profileMovie:"assets/movies/q075_seed12345_mhd_profiles.mp4" },
-  { seed:"67890", kind:"Hydro", latest:"00037", end:37, movie:"assets/movies/q075_seed67890_hydro_midplane_t0_t37.mp4", meridionalMovie:"assets/movies/q075_seed67890_hydro_meridional_t0_t37.mp4", profileMovie:"assets/movies/q075_seed67890_hydro_profiles.mp4" },
+  { seed:"67890", kind:"Hydro", latest:"00048", end:48, movie:"assets/movies/q075_seed67890_hydro_midplane_t0_t48.mp4", meridionalMovie:"assets/movies/q075_seed67890_hydro_meridional_t0_t48.mp4", profileMovie:"assets/movies/q075_seed67890_hydro_profiles_t0_t48.mp4" },
   { seed:"67890", kind:"MHD", latest:"00040", end:40, movie:"assets/movies/q075_seed67890_mhd_midplane_t0_t40.mp4", meridionalMovie:"assets/movies/q075_seed67890_mhd_meridional_t0_t40.mp4", profileMovie:"assets/movies/q075_seed67890_mhd_profiles.mp4" }
 ];
 const grid=document.querySelector("#case-grid"),dialog=document.querySelector("#movie-dialog"),player=document.querySelector("#movie-player"),options=document.querySelector("#movie-options");
